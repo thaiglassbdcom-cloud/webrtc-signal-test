@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: webrtc-signal-test
+    runtime: node
+    region: singapore
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: PORT
+        value: 10000
